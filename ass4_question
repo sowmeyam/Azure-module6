@@ -1,0 +1,7 @@
+Tasks To Be Performed:
+1. Use the previously created Linux VM
+2. Install Apache2 on this VM
+3. Create a Network Security Group to the subnet in which VM has been
+deployed
+4. Open NSG rules for subnet and VM on port 80
+5. Verify if you can see the Apache2 page
