@@ -1,0 +1,8 @@
+Tasks To Be Performed:
+1. Create a virtual network in West US
+2. Create another virtual network in South India
+3. Deploy virtual machine in West US with the virtual network in West US
+4. Deploy virtual machine in South India inside virtual network in South India
+5. Create VNet-VNet peering to connect West US and South India VM
+6. Check this by pinging VM1 to VM2 via ping command using private IP
+address
