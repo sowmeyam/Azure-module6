@@ -1,0 +1,4 @@
+Tasks To Be Performed:
+1. Use the previously created Apache2 VM
+2. Get a free domain from freenom.com
+3. Use Azure DNS to point this free domain to your VMs IP
